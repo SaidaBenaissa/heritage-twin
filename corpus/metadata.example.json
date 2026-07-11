@@ -1,0 +1,25 @@
+{
+  "id": "IMG-0001",
+  "title": "Example source document — replace with a real corpus item",
+  "type": "photograph | engraving | plan | survey | text",
+  "date_of_source": "1905",
+  "depicts": {
+    "site": "Monument name",
+    "period_shown": "circa 1300",
+    "elements": ["north tower", "main gate"]
+  },
+  "provenance": {
+    "repository": "Archive / museum / open collection name",
+    "reference": "catalogue number or URL",
+    "license": "public domain | CC-BY | ..."
+  },
+  "reliability": {
+    "is_primary_source": true,
+    "notes": "Why this document can (or cannot) be trusted for reconstruction"
+  },
+  "cidoc_crm_mapping": {
+    "E22_HumanMadeObject": "Monument name",
+    "E38_Image": "IMG-0001",
+    "P138_represents": "E22_HumanMadeObject"
+  }
+}
